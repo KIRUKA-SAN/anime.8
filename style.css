@@ -1,0 +1,131 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://s3.stroi-news.ru/img/zhivie-oboi-galaktika-interer-krasivo-foto-1.jpg');
+    background-size: cover;
+}
+
+.Kiruka {
+    width: 450px;
+    min-height: 500px;
+    background-color: rgba(255, 255, 255, 0.637);
+    color: rgb(79, 73, 193);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+} 
+
+.Kiruka h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 60px;
+    font-weight: 700;
+}
+
+.Kiruka .anime_username {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.anime_username input {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(236, 249, 255);
+    border: none;
+    outline: none;
+    border: 2px solid rgb(149, 227, 255);
+    border-radius: 40px;
+    padding: 20px 50px 20px 30px; 
+    font-weight: 700;
+}
+
+.anime_username  input::placeholder {
+    color: black;
+}
+
+.anime_username i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+}
+
+.Kiruka .anime_remember {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+    gap: 150px;
+    font-weight: 700; 
+}
+.anime_remember label input {
+    accent-color: rgb(255, 47, 92);
+    margin-right: 3px;
+}
+
+.anime_remember a {
+    color: rgb(22, 150, 255);
+    list-style: none;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.anime_remember a:hover {
+    color: rgb(0, 0, 255);
+    transition: 0.3s;
+    text-decoration: underline;
+}
+
+.Kiruka .btn {
+   width: 100%;
+   height: 45px;
+   background: white;
+   border: none;
+   outline: none;
+   border-radius: 40px;
+   box-shadow: 0 0 5px black;
+   font-size: 15px;
+   font-weight: 700;
+   transition: 0.3s;
+}
+
+.Kiruka .btn:hover {
+    color: white;
+    background-color: black;
+    transition: 0.3s;
+}
+
+.Kiruka .anime_link {
+   font-size: 15px;
+   text-align: center;
+   font-weight: 700;
+   margin: 0 0 0 30px;
+}
+
+.anime_link p {
+    margin-top: 30px;
+}
+
+.anime_link a {
+    text-decoration: none;
+    color: rgb(85, 108, 255);
+    transition: 0.3s;
+}
+
+.anime_link a:hover {
+    color: blue;
+    text-decoration: underline;
+    transition: 0.3s;
+}
